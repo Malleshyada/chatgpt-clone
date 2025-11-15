@@ -1,0 +1,102 @@
+[
+  {
+    "id": "1h6_c0KLTR",
+    "title": "Session 2",
+    "createdAt": "2025-11-15T07:32:26.047Z",
+    "history": []
+  },
+  {
+    "id": "q6VN0O5x7N",
+    "title": "Ai",
+    "createdAt": "2025-11-15T07:31:50.975Z",
+    "history": [
+      {
+        "id": "vsSwwKkU",
+        "role": "user",
+        "text": "ai",
+        "createdAt": "2025-11-15T07:32:00.699Z"
+      },
+      {
+        "id": "PHG4zIKU",
+        "role": "assistant",
+        "question": "ai",
+        "answer": {
+          "title": "Expense Report",
+          "description": "Sample monthly expense breakdown.",
+          "table": {
+            "headers": [
+              "Category",
+              "Amount",
+              "Status"
+            ],
+            "rows": [
+              [
+                "Groceries",
+                "₹5,000",
+                "Paid"
+              ],
+              [
+                "Electricity",
+                "₹1,200",
+                "Paid"
+              ],
+              [
+                "Internet",
+                "₹800",
+                "Pending"
+              ],
+              [
+                "Transport",
+                "₹2,000",
+                "Paid"
+              ]
+            ]
+          }
+        },
+        "liked": null,
+        "createdAt": "2025-11-15T07:32:00.699Z"
+      },
+      {
+        "id": "5RTzkG3z",
+        "role": "user",
+        "text": "weather",
+        "createdAt": "2025-11-15T07:32:20.554Z"
+      },
+      {
+        "id": "dWAq91bP",
+        "role": "assistant",
+        "question": "weather",
+        "answer": {
+          "title": "Weather Summary",
+          "description": "Sample weather data for demonstration.",
+          "table": {
+            "headers": [
+              "City",
+              "Temperature",
+              "Status"
+            ],
+            "rows": [
+              [
+                "Hyderabad",
+                "32°C",
+                "Sunny"
+              ],
+              [
+                "Chennai",
+                "34°C",
+                "Hot"
+              ],
+              [
+                "Bengaluru",
+                "27°C",
+                "Cloudy"
+              ]
+            ]
+          }
+        },
+        "liked": null,
+        "createdAt": "2025-11-15T07:32:20.554Z"
+      }
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "defaultResponses": [
+    {
+      "title": "User Info Quick Table",
+      "description": "Basic user information summary.",
+      "table": {
+        "headers": ["Field","Value"],
+        "rows": [
+          ["Name","John Doe"],
+          ["Age","29"],
+          ["Location","Bengaluru, India"],
+          ["Member Since","2021-06-10"]
+        ]
+      }
+    },
+
+    {
+      "title": "ChatGPT Overview",
+      "description": "A quick summary about ChatGPT model capabilities.",
+      "table": {
+        "headers": ["Topic", "Details"],
+        "rows": [
+          ["Model", "GPT-based AI"],
+          ["Creator", "OpenAI"],
+          ["Use Cases", "Chat, Coding, Writing, Analysis"],
+          ["Knowledge Cutoff", "2024"]
+        ]
+      }
+    },
+
+    {
+      "title": "Weather Summary",
+      "description": "Sample weather data for demonstration.",
+      "table": {
+        "headers": ["City", "Temperature", "Status"],
+        "rows": [
+          ["Hyderabad", "32°C", "Sunny"],
+          ["Chennai", "34°C", "Hot"],
+          ["Bengaluru", "27°C", "Cloudy"]
+        ]
+      }
+    },
+
+    {
+      "title": "AI Companies Comparison",
+      "description": "Popular AI companies and their specialties.",
+      "table": {
+        "headers": ["Company", "Strength", "Country"],
+        "rows": [
+          ["OpenAI", "Generative AI", "USA"],
+          ["Google DeepMind", "Reinforcement Learning", "UK/USA"],
+          ["Anthropic", "Safety-focused AI", "USA"]
+        ]
+      }
+    },
+
+    {
+      "title": "Programming Languages Popularity",
+      "description": "Top programming languages in 2025.",
+      "table": {
+        "headers": ["Rank", "Language", "Usage"],
+        "rows": [
+          ["1", "JavaScript", "Web Development"],
+          ["2", "Python", "AI & ML"],
+          ["3", "Java", "Enterprise Apps"],
+          ["4", "C++", "System Programming"]
+        ]
+      }
+    },
+
+    {
+      "title": "Expense Report",
+      "description": "Sample monthly expense breakdown.",
+      "table": {
+        "headers": ["Category", "Amount", "Status"],
+        "rows": [
+          ["Groceries", "₹5,000", "Paid"],
+          ["Electricity", "₹1,200", "Paid"],
+          ["Internet", "₹800", "Pending"],
+          ["Transport", "₹2,000", "Paid"]
+        ]
+      }
+    }
+  ]
+}

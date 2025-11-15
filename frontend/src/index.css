@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html, body, #root { height: 100%; }
+
+
+/* small extra spacing for the layout */
+.app-bg-light { background: linear-gradient(180deg,#f8fafc,#ffffff); }
+.app-bg-dark { background: linear-gradient(180deg,#0b1220,#071228); }
